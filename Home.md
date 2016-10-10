@@ -69,7 +69,7 @@ Antialiasing is used for diminishing jaggies - stairstep-like lines that should
 It comes with two antialiasing modes :
 
 - FXAA (Fast Approximate Anti-Aliasing) : a very cheap but low quality method that should run fast on every platform, mobile included.
-- TAA (Temporal Anti-Aliasing) : a higher quality, more expensive method for desktop & console platforms (no mobile support). Make sure you read the [Known issues][] section as this mode has a few limitations that remain to be addressed.
+- TAA (Temporal Anti-Aliasing) : a higher quality, more expensive method for desktop & console platforms (no mobile support). Make sure you read the [Known issues](#known-issues) section as this mode has a few limitations that remain to be addressed.
 
 <p align="center"><img src="http://i.imgur.com/S56HVHV.gif"></p>
 
