@@ -141,7 +141,7 @@ You can also set the `Adaptation Type` to `Fixed` if you don't need the eye adap
 >
 > Use the Eye Adaptation Debug View for easier tweaking.
 
-<p align="center"><img src="http://i.imgur.com/Q9u74G0.gif"></p>
+<p align="center"><a href="http://i.imgur.com/Q9u74G0.gifv">View a quick Video demo</a></p>
 
 ### Bloom
 
