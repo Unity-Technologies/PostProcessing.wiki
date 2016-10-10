@@ -1,3 +1,5 @@
+**Table of Contents**
+
 - [What is it ?](#what-is-it--)
 - [Disclaimer](#disclaimer)
 - [Installation](#installation)
