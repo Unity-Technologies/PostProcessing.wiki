@@ -1,5 +1,3 @@
-# Post-processing Stack
-
 ## What is it ?
 
 The new unity post-processing stack is an über effect that combines a complete set of image effects into a single post-process pipeline. This has a few advantages :
