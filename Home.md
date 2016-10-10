@@ -337,3 +337,5 @@ If you want to contribute to the repository please do the following:
 - We will either accept or reject it.
 - We will run some internal code beautification tools.
 - We will close the branch and merge it to trunk.
+
+If you just want to report a bug you can use the [Issue system](../../issues) on Github.
