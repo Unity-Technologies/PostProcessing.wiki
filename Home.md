@@ -14,7 +14,7 @@ This feature is currently in beta, thus the API and settings may change in the f
 
 Easy mode :
 
-- Download [the latest build](../../releases) and import it into your project.
+- Download [the latest build](https://github.com/Unity-Technologies/PostProcessing/releases) and import it into your project.
 
 Advanced mode :
 
