@@ -19,9 +19,9 @@ Easy mode :
 Advanced mode :
 
 - Clone this repository (we recommend the use of [GitHub Desktop](https://desktop.github.com/)).
-- Copy both `Editor Default Resources` and `PostProcessing` folders into your project `Assets` folder.
+- Copy the `PostProcessing` folder into your project `Assets` folder.
 
-You can move `PostProcessing` anywhere in your project but `Editor Default Resources` **must** remain at the root of the `Assets` folder.
+Note that you can move `PostProcessing` anywhere in your project.
 
 ## Usage
 
