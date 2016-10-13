@@ -10,6 +10,8 @@ The new unity post-processing stack is an über effect that combines a complete 
 
 This feature is currently in beta, thus the API and settings may change in the future. We'll do our best to make sure we don't break compatibility between versions but it may still happen. Make sure you read the [Restrictions](#restrictions) and [Known issues](#known-issues) sections.
 
+This guide targets [the latest build](https://github.com/Unity-Technologies/PostProcessing/releases), not the current trunk.
+
 ## Installation
 
 Easy mode :
