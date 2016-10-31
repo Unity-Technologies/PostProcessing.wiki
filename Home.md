@@ -52,7 +52,7 @@ Selecting a profile will show the inspector window for editing the profile setti
 
 To assign the profile to the behaviour you can drag it from the project panel to the component or use the object selector in the inspector.
 
-<p align="center"><img src="http://i.imgur.com/I55wDKA.png"></p>
+<p align="center"><img src="http://i.imgur.com/Z4UoolN.png"></p>
 
 Back to the profile, selecting the checkbox on each effect in the inspector allows you to enable / disable individual effects. You'll find more information about each effect in the [Effects](#effects) section.
 
@@ -66,7 +66,7 @@ Here's a list of all effects currently available in the stack. This guide won't 
 
 Antialiasing is used for diminishing jaggies - stairstep-like lines that should be smooth.
 
-<p align="center"><img src="http://i.imgur.com/XTQAPmk.png"></p>
+<p align="center"><img src="http://i.imgur.com/Ek1kpIN.png"></p>
 
 It comes with two antialiasing modes :
 
@@ -79,7 +79,7 @@ It comes with two antialiasing modes :
 
 Screen Space Ambient Occlusion approximates ambient occlusion in real-time. It relies on the depth and normals buffers to darken creases, holes and surfaces that are close to each other. In real life, such areas tend to block out or occlude ambient light, hence they appear darker.
 
-<p align="center"><img src="http://i.imgur.com/qP02vng.png"></p>
+<p align="center"><img src="http://i.imgur.com/FOxcJCH.png"></p>
 
 Beware that this effect can be quite expensive, especially when viewed very close to the camera. For that reason it is recommended to always enable `Downsampling` and favor a low radius setting.
 
@@ -111,11 +111,11 @@ This effect is currently being rewritten from scratch and will be available in a
 
 This effect simulates the fact that for most camera systems ‘light’ gets accumulated over time (instead of just taking discrete snapshots). Fast camera or object motion will hence produce blurred images.
 
-<p align="center"><img src="http://i.imgur.com/h8QWe1A.png"></p>
+<p align="center"><img src="http://i.imgur.com/UtHAVoJ.png"></p>
 
 Generally speaking, you should only use the `Shutter Speed Simulation` settings. `Multiple Frame Blending` does frame accumulation like old-school motion blur effects did and is mainly used to get a high-speed effect in racing games, or a "drunk effect". Both features can be activated at the same time.
 
-Pushing `Max Blur Radius` and `Sample Count` up will affect performances negatively.
+Pushing `Sample Count` up will affect performances negatively.
 
 > `Shutter Speed Simulation` isn't available on mobile platforms.
 
@@ -165,7 +165,7 @@ You can also add a `Dirt Texture` to simulate a dirty lens effect and affect how
 
 This effect offers a fully real-time HDR color grading pipeline based on industry standards and well-known softwares from the movie industry. Internal processing is done in the ACES color-space for best results.
 
-<p align="center"><img src="http://i.imgur.com/QFgk2xc.png"></p>
+<p align="center"><img src="http://i.imgur.com/obqwCxp.png"></p>
 
 A few tonemapping modes are available :
 
@@ -228,14 +228,9 @@ Performances depend on the `Intensity` value (the higher it is, the slower the r
 
 This effect adds a thin layer of grain to the render to simulate "filmic" noise.
 
-<p align="center"><img src="http://i.imgur.com/kbNLDWt.png"></p>
+<p align="center"><img src="http://i.imgur.com/npBZb37.png"></p>
 
-Two modes are available :
-
-- `Fast` looks like white noise and is very fast to compute but doesn't look like actual grain.
-- `Filmic` uses a perlin-like noise implementation and look more natural but is slower to compute.
-
-You can use `Luminance Contribution` to control the noisiness response curve based on scene luminance. Lower values mean less noise in dark areas.
+You can use `Luminance Contribution` to control the noisiness response curve based on scene luminance. You can Uncheck `Colored` if you don't need colored noise as it will make the effect faster.
 
 ### Vignette
 
@@ -305,7 +300,6 @@ The following features only work on compute shader-enabled platforms (Windows / 
   * Motion Blur
   * Screen Space Reflections
 - Temporal Anti-aliasing has a few issues right now :
-  * Transparent materials jitter when TAA is applied before them.
   * Doesn't work when MSAA is enabled.
   * Currently broken on macOS + Gamma in Unity 5.4.
 - When working with the Forward rendering path and MSAA enabled, the following features don't work correctly (this is fixed in 5.6) :
