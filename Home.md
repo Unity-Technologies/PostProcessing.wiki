@@ -105,7 +105,11 @@ More documentation to come...
 
 ### Depth of Field
 
-This effect is currently being rewritten from scratch and will be available in a future version.
+This effect simulates the properties of a camera lens. In real life, a camera can only focus sharply on an object at a specific distance; objects nearer or farther from the camera will be somewhat out of focus. The blurring not only gives a visual cue about an object’s distance but also introduces Bokeh which is the term for pleasing visual artifacts that appear around bright areas of the image as they fall out of focus.
+
+<p align="center"><img src="http://i.imgur.com/6l3f05r.png"></p>
+
+`Kernel Size` dictates the convolution kernel size of the bokeh filter, which determines the maximum radius of bokeh. It also affects the performance (the larger the kernel is, the longer the GPU time is required).
 
 ### Motion Blur
 
