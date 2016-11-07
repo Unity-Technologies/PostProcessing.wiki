@@ -299,7 +299,7 @@ The following features only work on compute shader-enabled platforms (Windows / 
 
 ## Known issues
 
-- The following features don't work properly with Single Pass Stereo Rendering yet :
+- The following features don't work properly with VR yet :
   * Temporal Anti-aliasing
   * Motion Blur
   * Screen Space Reflections
