@@ -101,7 +101,7 @@ More documentation to come...
 >
 > SSR requires the use of the Deferred rendering path.
 
-<p align="center"><img src="http://i.imgur.com/FsRlOjc.gif"></p>
+<p align="center"><img src="http://i.imgur.com/jp0pSmj.gif"></p>
 
 ### Depth of Field
 
