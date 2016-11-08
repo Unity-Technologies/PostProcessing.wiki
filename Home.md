@@ -111,6 +111,8 @@ This effect simulates the properties of a camera lens. In real life, a camera ca
 
 `Kernel Size` dictates the convolution kernel size of the bokeh filter, which determines the maximum radius of bokeh. It also affects the performance (the larger the kernel is, the longer the GPU time is required).
 
+<p align="center"><img src="http://i.imgur.com/hiXKDaI.gif"></p>
+
 ### Motion Blur
 
 This effect simulates the fact that for most camera systems ‘light’ gets accumulated over time (instead of just taking discrete snapshots). Fast camera or object motion will hence produce blurred images.
