@@ -316,6 +316,7 @@ The following features only work on compute shader-enabled platforms (Windows / 
 - Motion Blur isn't working correctly with AMD Polaris GPUs when working with DirectX 9.
 - If you have several inspectors opened, only the last active one will be able to draw & update monitors.
 - Mobile support is currently untested.
+- WebGL support is currently untested.
 
 ## License
 
