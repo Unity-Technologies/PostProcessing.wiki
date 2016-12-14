@@ -317,6 +317,7 @@ The following features only work on compute shader-enabled platforms (Windows / 
 - If you have several inspectors opened, only the last active one will be able to draw & update monitors.
 - Mobile support is currently untested.
 - WebGL support is currently untested.
+- "First build" time on slower computers can take as long as 15 minutes due to the amount of keyword combinations in the Uber shader.
 
 ## License
 
