@@ -344,3 +344,7 @@ If you want to contribute to the repository please do the following:
 - We will close the branch and merge it to trunk.
 
 If you just want to report a bug you can use the [Issue system](https://github.com/Unity-Technologies/PostProcessing/issues) on Github.
+
+## Further Reading
+
+- [Runtime Post Processing Modification](https://github.com/Unity-Technologies/PostProcessing/wiki/Runtime-Post-Processing-Modification)
