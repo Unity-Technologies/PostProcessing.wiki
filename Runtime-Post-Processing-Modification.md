@@ -6,7 +6,8 @@ Another way would be to keep an internal copy of the asset and modify it instead
 
 Here's a simple pulsating vignette effect using this technique:
 
-```using UnityEngine;
+```
+using UnityEngine;
 using UnityEngine.PostProcessing;
 
 [RequireComponent(typeof(PostProcessingBehaviour))]
@@ -34,6 +35,7 @@ public class AnimationDemo : MonoBehaviour
         vignette.smoothness = Mathf.Abs(Mathf.Sin(Time.realtimeSinceStartup) * 0.99f) + 0.01f;
         m_Profile.vignette.settings = vignette;
     }
-}```
+}
+```
 
 If you need more complex setups you'll probably want the internal profile copy to be handled by a manager. For an example of this you can see/use Keijiro's [Post Processing Utilities](https://github.com/keijiro/PostProcessingUtilities).
