@@ -312,6 +312,7 @@ The following features only work on compute shader-enabled platforms (Windows / 
   * Ambient Occlusion
   * Motion Blur
   * Motion Vector Debug View
+  * Depth of Field
 - Screen Space Reflection has some artifacts on AMD GPUs.
 - Motion Blur isn't working correctly with AMD Polaris GPUs when working with DirectX 9.
 - If you have several inspectors opened, only the last active one will be able to draw & update monitors.
