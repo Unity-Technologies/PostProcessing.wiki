@@ -47,3 +47,5 @@ Back in Unity, it will detect the CUBE and automatically convert it to a `Textur
 </p>
 
 And you're done. You can keep grading in Resolve and override the previously saved CUBE file, Unity will automatically update the `Texture3D` used for real-time grading.
+
+Volume blending with external LUTs is, of course, supported out-of-the-box.
