@@ -60,11 +60,11 @@ Second, you'll need to tell Unity that this is a class that holds post-processin
 
 The third parameter is the menu entry for the effect. You can use `/` to create sub-menu categories.
 
-Finally, there's an optional fourth parameter `allowInSceneView` which, as its name suggests, enables the effect in the scene view or not. It's set to `true` by default but you may want to disable it for temporal effects or effects that makes level editing hard.
+Finally, there's an optional fourth parameter `allowInSceneView` which, as its name suggests, enables the effect in the scene view or not. It's set to `true` by default but you may want to disable it for temporal effects or effects that make level editing hard.
 
-For parameters themselves you could use any type you need, but if you want these to be overridable and blendable in volumes you'll have to use boxed fields. In our case we'll simply add a `FloatParameter` with a fixed range going from `0` to `1`. You can get a full list of builtin parameter classes by browsing through the `ParameterOverride.cs` source file in `/PostProcessing/Runtime/`, or you can create your own quite easily by following the way it's done in that same source file.
+For parameters themselves you can use any type you need, but if you want these to be overridable and blendable in volumes you'll have to use boxed fields. In our case we'll simply add a `FloatParameter` with a fixed range going from `0` to `1`. You can get a full list of builtin parameter classes by browsing through the `ParameterOverride.cs` source file in `/PostProcessing/Runtime/`, or you can create your own quite easily by following the way it's done in that same source file.
 
-Note that you can also override the `IsEnabledAndSupported()` method of `PostProcessEffectSettings` to set your own requirements for the effect (in case it requires specific hardware) or even to silently disable the effect until some condition is met. For example, in our case we could automatically disable the effect if the blend parameter is `0` like this:
+Note that you can also override the `IsEnabledAndSupported()` method of `PostProcessEffectSettings` to set your own requirements for the effect (in case it requires specific hardware) or even to silently disable the effect until a condition is met. For example, in our case we could automatically disable the effect if the blend parameter is `0` like this:
 
 ```csharp
 public override bool IsEnabledAndSupported()
@@ -132,7 +132,7 @@ Shader "Hidden/Custom/Grayscale"
         {
             float4 color = SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, i.texcoord);
             float luminance = dot(color.rgb, float3(0.2126729, 0.7151522, 0.0721750));
-            color.rgb = lerp(color.rgb, luminance, _Blend);
+            color.rgb = lerp(color.rgb, luminance.xxx, _Blend.xxx);
             return color;
         }
 
@@ -171,7 +171,7 @@ Builtin effects are automatically ordered, but what about custom effects? As soo
 [[/images/custom-effect-ordering.png|Custom Effect Ordering]]
 </p>
 
-They will be pre-sorted by injection point but you can re-order these at will. The order is per-layer, which means you can use different ordering scheme per-camera.
+They will be pre-sorted by injection point but you can re-order these at will. The order is per-layer, which means you can use different ordering schemes per-camera.
 
 ## Custom editor
 
