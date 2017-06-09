@@ -47,9 +47,9 @@ By default it's completely empty. From there we can do two types of volumes:
 
 We want a global volume, so let's enable `Is Global`.
 
-The `Priority` fields define the volume order in the stack. The higher this number is, the higher priority a volume has.
+The `Priority` field defines the volume order in the stack. The higher this number is, the higher priority a volume has.
 
-We also need a to create a profile for this volume (or re-use an existing one). Let's create one by clicking the `New` button. It will be created as an asset file in your project. To edit a profile content you can either select this asset or go to a volume inspector where it will be replicated. Once a profile as been assigned you'll see a new button appear, `Clone`. This one will duplicate the currently assigned profile and set it on the volume automatically. This can be handy when you want to create quick variations of a same profile (although you should really use the override system if possible).
+We also need a to create a profile for this volume (or re-use an existing one). Let's create one by clicking the `New` button. It will be created as an asset file in your project. To edit a profile content you can either select this asset or go to a volume inspector where it will be replicated for easier access. Once a profile as been assigned you'll see a new button appear, `Clone`. This one will duplicate the currently assigned profile and set it on the volume automatically. This can be handy when you want to create quick variations of a same profile (although you should really use the override system if possible).
 
 We can now start adding effect overrides to the stack.
 
