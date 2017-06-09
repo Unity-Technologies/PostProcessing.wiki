@@ -1,6 +1,6 @@
 ## Post-processing stack (v1)
 * [[Quickstart|(v1) Quickstart]]
-* [[Runtime Post-processing Modification|(v1) Runtime Post Processing Modification]]
+* [[Runtime post-processing modification|(v1) Runtime Post Processing Modification]]
 
 ## Post-processing stack (v2)
 * [[Quickstart|(v2) Quickstart]]
