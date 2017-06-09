@@ -36,7 +36,7 @@ public sealed class GrayscaleRenderer : PostProcessEffectRenderer<Grayscale>
 
 We need two classes, one to store settings (data) and another one to handle the rendering part (logic).
 
-#### Settings
+### Settings
 
 The settings class holds the data for our effect. These are all the user-facing fields you'll see in the volume inspector.
 
@@ -76,7 +76,7 @@ public override bool IsEnabledAndSupported()
 
 That way the effect won't be executed at all unless `blend > 0`.
 
-#### Renderer
+### Renderer
 
 Let's look at the rendering logic now. Our renderer extends `PostProcessEffectRenderer<T>`, with `T` being the settings type to attach to this renderer.
 
