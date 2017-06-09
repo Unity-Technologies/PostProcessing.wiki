@@ -169,7 +169,9 @@ Other than that, the rest is standard shader code. Here we compute the luminance
 
 Builtin effects are automatically ordered, but what about custom effects? As soon as you create a new effect or import it into your project it'll be added to the `Custom Effect Sorting` lists in the `Post Process Layer` component on your camera(s).
 
+<p align="center">
 [[/images/custom-effect-ordering.png|Custom Effect Ordering]]
+</p>
 
 They will be pre-sorted by injection point but you can re-order these at will. The order is per-layer, which means you can use different ordering scheme per-camera.
 
