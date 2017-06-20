@@ -10,7 +10,7 @@ You can also clone it straight to your `Assets` folder if you prefer to save tim
 
 > For maximum awesomeness we recommend that you work in Linear + HDR. It will still work in Gamma + LDR, although it won't look as good with some effects.
 
-First, you need to add to `Post Process Layer` component to the camera you want to apply post-processing to. You can do that by selecting your camera and use one of the following ways:
+First, you need to add a `Post Process Layer` component to the camera you want to apply post-processing to. You can do that by selecting your camera and use one of the following ways:
 
 - Drag the `PostProcessLayer.cs` script from the project panel to the camera.
 - Use the menu `Component -> Rendering -> Post Process Layer`.
