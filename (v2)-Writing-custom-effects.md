@@ -67,7 +67,7 @@ For parameters themselves you can use any type you need, but if you want these t
 Note that you can also override the `IsEnabledAndSupported()` method of `PostProcessEffectSettings` to set your own requirements for the effect (in case it requires specific hardware) or even to silently disable the effect until a condition is met. For example, in our case we could automatically disable the effect if the blend parameter is `0` like this:
 
 ```csharp
-public override bool IsEnabledAndSupported()
+public override bool IsEnabledAndSupported(PostProcessRenderContext context)
 {
     return enabled.value
         && blend.value > 0f;
