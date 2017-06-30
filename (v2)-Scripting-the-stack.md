@@ -116,7 +116,7 @@ The `PostProcessProfile` class has a few utility methods to help you manage assi
 - `T AddSettings<T>()`: creates, adds and returns a new effect or type `T` to the profile. Will throw an exception if it already exists.
 - `PostProcessEffectSettings AddSettings(PostProcessEffectSettings effect)`: adds and returns an effect you created yourself to the profile.
 - `void RemoveSettings<T>()`: removes an effect from the profile. Will throw an exception if it doesn't exist.
-- `bool HasSettings<T>(out T outSetting)`: gets an effect from the profile, returns `true` if one was found, `false` otherwise.
+- `bool TryGetSettings<T>(out T outSetting)`: gets an effect from the profile, returns `true` if one was found, `false` otherwise.
 
 You'll find more methods by browsing the `/PostProcessing/Runtime/PostProcessProfile.cs` source file.
 
