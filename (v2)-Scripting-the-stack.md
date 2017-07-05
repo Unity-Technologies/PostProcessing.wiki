@@ -22,7 +22,7 @@ Now let's look at a slightly more complex effect. We want to create a pulsating 
 
 ```csharp
 using UnityEngine;
-using UnityEngine.Experimental.PostProcessing;
+using UnityEngine.Rendering.PostProcessing;
 
 public class VignettePulse : MonoBehaviour
 {
@@ -62,7 +62,7 @@ Let's use DOTween for this example. We won't go into details about it (it alread
 
 ```csharp
 using UnityEngine;
-using UnityEngine.Experimental.PostProcessing;
+using UnityEngine.Rendering.PostProcessing;
 using DG.Tweening;
 
 public class VignettePulse : MonoBehaviour
