@@ -13,7 +13,7 @@ Full code listing:
 ```csharp
 using System;
 using UnityEngine;
-using UnityEngine.Experimental.PostProcessing;
+using UnityEngine.Rendering.PostProcessing;
  
 [Serializable]
 [PostProcess(typeof(GrayscaleRenderer), PostProcessEvent.AfterStack, "Custom/Grayscale")]
@@ -182,8 +182,8 @@ By default editors for settings classes are automatically created for you. But s
 If we were to replicate the default editor for our `Grayscale` effect, it would look like this:
 
 ```csharp
-using UnityEngine.Experimental.PostProcessing;
-using UnityEditor.Experimental.PostProcessing;
+using UnityEngine.Rendering.PostProcessing;
+using UnityEditor.Rendering.PostProcessing;
 
 [PostProcessEditor(typeof(Grayscale))]
 public sealed class GrayscaleEditor : PostProcessEffectEditor<Grayscale>
