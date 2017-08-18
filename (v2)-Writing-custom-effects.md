@@ -34,6 +34,8 @@ public sealed class GrayscaleRenderer : PostProcessEffectRenderer<Grayscale>
 }
 ```
 
+> **Important**: this code has to be stored in a file named `Grayscale.cs`. Because of how serialization works in Unity, you have to make sure that the file is named after your settings class name or it won't be serialized properly.
+
 We need two classes, one to store settings (data) and another one to handle the rendering part (logic).
 
 ### Settings
