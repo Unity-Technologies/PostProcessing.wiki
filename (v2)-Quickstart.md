@@ -25,6 +25,9 @@ Let's go over the most important settings:
 - **Trigger**: by default the camera itself will be assigned to it. This is the transform that will drive the volume blending feature. In some cases you may want to use a transform other than the camera, e.g. for a top down game you'll want the player character to drive the animation instead of the camera transform.
 - **Layer**: a mask of layers to consider for volume blending. It allows you to do volume filtering and is especially useful to optimize volume traversal. You should always have your volumes in dedicated layers instead of the default one for best performances. By default it's set to `Nothing` so don't forget to change it or local volumes won't have any effect.
 - **Anti-aliasing**: sets an anti-aliasing method for this camera.
+- **Stop NaN Propagation**: will kill any invalid / NaN pixel and replace it with black before post-processing is applied.
+
+The `Rendering Features` section holds lighting effects tied to the camera, such as Deferred Fog, Ambient Occlusion or Screen-space reflections.
 
 You'll also find a set of utilities in the `Toolkit` section (see the page about [[External LUT authoring|(v2) External LUT authoring]]) and a `Custom Effect Sorting` section to fine tune the execution order of your [[custom effects|(v2) Writing custom effects]].
 
