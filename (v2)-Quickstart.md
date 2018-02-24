@@ -27,7 +27,7 @@ Let's go over the most important settings:
 - **Anti-aliasing**: sets an anti-aliasing method for this camera.
 - **Stop NaN Propagation**: will kill any invalid / NaN pixel and replace it with black before post-processing is applied.
 
-The `Rendering Features` section holds lighting effects tied to the camera, such as Deferred Fog, Ambient Occlusion or Screen-space reflections.
+The `Rendering Features` section holds specific render pipeline features (like Fog when working with the standard deferred render pipeline).
 
 You'll also find a set of utilities in the `Toolkit` section (see the page about [[External LUT authoring|(v2) External LUT authoring]]) and a `Custom Effect Sorting` section to fine tune the execution order of your [[custom effects|(v2) Writing custom effects]].
 
