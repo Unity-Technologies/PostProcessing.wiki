@@ -2,6 +2,10 @@ This guide gives a very quick & basic overview of the new post-processing framew
 
 ## Installation
 
+> If you're working with one of the scriptable render pipelines distributed via the package manager you can skip this step as the Post-processing package will already be installed.
+>
+> If not and if you're working on 2018.1 you can use the package manager to easily install it.
+
 Clone the `v2` branch of this repository (we recommend the use of [GitHub Desktop](https://desktop.github.com/)) or download it using the `Download` button at the top-right of the screen and copy the `PostProcessing` folder into your project `Assets` folder.
 
 You can also clone it straight to your `Assets` folder if you prefer to save time.
