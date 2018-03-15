@@ -6,7 +6,7 @@ The **Color Grading** effect comes with three modes:
 
 - **Low Definition Range:** this mode is aimed at lower-end platforms but it can be used on any platform. Grading is applied to the final rendered frame clamped in a [0,1] range and stored in a standard LUT.
 - **High Definition Range:** this mode is aimed at platforms that support HDR rendering. All the color operations will be applied in HDR and stored into a 3D log-encoded LUT to ensure a sufficient range coverage and precision (Alexa LogC El1000).
-- **External:** this mode allows you to provide a custom 3D LUT authored in an external software. <!-- TODO: should point to a tutorial about that -->
+- **External:** this mode allows you to provide a custom 3D LUT authored in an external software. **TODO:** tutorial
 
 ### Requirements
 
@@ -24,7 +24,7 @@ See the [Graphics Hardware Capabilities and Emulation](https://docs.unity3d.com/
 
 | Property       | Function                                                     |
 | :-------------- | :------------------------------------------------------------ |
-| Lookup Texture | **LDR:** A custom lookup texture (strip format, e.g. 256x16) to apply before the rest of the color grading operators. If none is provided, a neutral one will be generated internally.<br />**External**: A custom 3D log-encoded texture. <!-- TODO: link to tutorial. --> |
+| Lookup Texture | **LDR:** A custom lookup texture (strip format, e.g. 256x16) to apply before the rest of the color grading operators. If none is provided, a neutral one will be generated internally.<br />**External**: A custom 3D log-encoded texture. **TODO:** tutorial |
 
 ## Tonemapping
 
