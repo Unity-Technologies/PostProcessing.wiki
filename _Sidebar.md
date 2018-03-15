@@ -2,7 +2,7 @@
 
 <a href="https://github.com/Unity-Technologies/PostProcessing/wiki">Home</a><br>
 <a href="https://github.com/Unity-Technologies/PostProcessing/wiki/Installation">Installation</a><br>
-<a href="https://github.com/Unity-Technologies/PostProcessing/wiki/Quick-start">Quick-start</a><br>
+<a href="https://github.com/Unity-Technologies/PostProcessing/wiki/Quick-start">Quick-start</a>
 
 [//]: # (EFFECTS)
 
@@ -29,5 +29,6 @@
 <a href="https://github.com/Unity-Technologies/PostProcessing/wiki/Writing-Custom-Effects">Writing Custom Effects</a><br>
 </details>
 
+<br>
 <a href="https://github.com/Unity-Technologies/PostProcessing/wiki/Debugging">Debugging</a><br>
 <a href="https://github.com/Unity-Technologies/PostProcessing/wiki/Troubleshooting">Troubleshooting</a><br>
