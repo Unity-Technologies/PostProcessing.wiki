@@ -6,7 +6,7 @@ Custom effects need a minimum of two files: a C# and a HLSL source files (note t
 
 > **Note:** this quick-start guide requires moderate knowledge of C# and shader programming. We won't go over every detail here, consider it as an overview more than an in-depth tutorial.
 
-## C###
+## C#
 
 Full code listing:
 
