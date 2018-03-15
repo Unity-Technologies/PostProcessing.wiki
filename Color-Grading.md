@@ -99,7 +99,7 @@ This is used to modify the influence of each input color channel on the overall 
 
 The trackballs are used to perform three-way color grading. Adjusting the position of the point on the trackball will have the effect of shifting the hue of the image towards that color in the given tonal range. Different trackballs are used to affect different ranges within the image. Adjusting the slider under the trackball offsets the color lightness of that range.
 
-> **Note:** you can right-click a trackball to reset it to its default value.
+> **Note:** you can right-click a trackball to reset it to its default value. You can also change the trackballs sensitivity by going to `Edit -> Preferences -> PostProcessing`.
 
 > **TODO:** editor UI screenshot
 
