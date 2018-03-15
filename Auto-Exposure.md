@@ -35,7 +35,7 @@ Use the `Filtering` range to exclude the darkest and brightest part of the image
 
 You can also set the `Type` to `Fixed` if you don’t need the eye adaptation effect and it will behave like an auto-exposure setting.
 
-It is recommended to use the **Light Meter** [monitor]() when setting up this effect.
+It is recommended to use the **Light Meter** [monitor](https://github.com/Unity-Technologies/PostProcessing/wiki/Debugging) when setting up this effect.
 
 ### Requirements
 
