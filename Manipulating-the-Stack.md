@@ -121,3 +121,12 @@ The `PostProcessProfile` class has a few utility methods to help you manage assi
 You'll find more methods by browsing the `/PostProcessing/Runtime/PostProcessProfile.cs` source file.
 
 > **Important:** Don't forget to destroy any manually created profiles or effects.
+
+## Additional notes
+
+If you need to instantiate `PostProcessLayer` at runtime you'll need to make sure resources are properly bound to it. After the component has been added, don't forget to call `Init()` on it with a reference to the `PostProcessResources` file as a parameter.
+
+```csharp
+var postProcessLayer = gameObject.AddComponent<PostProcessLayer>();
+postProcessLayer.Init(resources);
+```
