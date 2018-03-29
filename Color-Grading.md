@@ -25,6 +25,7 @@ See the [Graphics Hardware Capabilities and Emulation](https://docs.unity3d.com/
 | Property       | Function                                                     |
 | :-------------- | :------------------------------------------------------------ |
 | Lookup Texture | **LDR:** A custom lookup texture (strip format, e.g. 256x16) to apply before the rest of the color grading operators. If none is provided, a neutral one will be generated internally.<br />**External**: A custom 3D log-encoded texture. **TODO:** tutorial |
+| Contribution   | **LDR:** How much of the lookup texture will contribute to the color grading. |
 
 ## Tonemapping
 
