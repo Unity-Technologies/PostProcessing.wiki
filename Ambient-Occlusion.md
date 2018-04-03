@@ -13,7 +13,9 @@ The effect comes with two modes:
 
 This is a standard implementation of ambient obscurance that works on non modern platforms. If you target a compute-enabled platform we recommend that you use the **Multi-scale Volumetric Occlusion** mode instead.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/ssao-1.png|Scalable Ambient Obscurance]]
+</p>
 
 ### Properties
 
@@ -44,7 +46,9 @@ See the [Graphics Hardware Capabilities and Emulation](https://docs.unity3d.com/
 
 This is a more modern version of ambient occlusion heavily optimized for consoles and desktop platforms. It generally looks better and runs faster than the other mode on these platforms but requires compute shader support.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/ssao-2.png|Multi-scale Volumetric Occlusion]]
+</p>
 
 ### Properties
 
