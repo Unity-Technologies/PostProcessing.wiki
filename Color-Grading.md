@@ -14,9 +14,11 @@ The **Color Grading** effect comes with three modes:
 
 See the [Graphics Hardware Capabilities and Emulation](https://docs.unity3d.com/Manual/GraphicsEmulation.html) page for further details and a list of compliant hardware.
 
-## Global settings
+## Global Settings
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-1.png|Color Grading - Global Settings]]
+</p>
 
 > **Note:** these are only available for the **Low Definition Range** and **External** modes.
 
@@ -40,7 +42,9 @@ The **High Definition Range** mode comes with 4 tonemapping operators:
 - **ACES**: uses a close approximation of the reference [ACES](http://www.oscars.org/science-technology/sci-tech-projects/aces) tonemapper for a more filmic look. Because of that, it is more contrasted than **Neutral** and has an effect on actual color hue & saturation. Note that if you enable this tonemapper all the grading operations will be done in the ACES color spaces for optimal precision and results.
 - **Custom:** a fully parametric tonemapper.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-2.png|Color Grading - Tonemapping]]
+</p>
 
 > **Note**: these are only available for the **High Definition Range** mode.
 
@@ -59,7 +63,9 @@ The **High Definition Range** mode comes with 4 tonemapping operators:
 
 ## White Balance
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-3.png|Color Grading - White Balance]]
+</p>
 
 ### Properties
 
@@ -70,7 +76,9 @@ The **High Definition Range** mode comes with 4 tonemapping operators:
 
 ## Tone
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-4.png|Color Grading - Tone]]
+</p>
 
 ### Properties
 
@@ -87,7 +95,9 @@ The **High Definition Range** mode comes with 4 tonemapping operators:
 
 This is used to modify the influence of each input color channel on the overall mix of the output channel. For example, increasing the influence of the green channel on the overall mix of the red channel will adjust all areas of the image containing green (including neutral/monochrome) to become more reddish in hue.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-5.png|Color Grading - Channel Mixer]]
+</p>
 
 ### Properties
 
@@ -104,7 +114,9 @@ The trackballs are used to perform three-way color grading. Adjusting the positi
 
 > **Note:** you can right-click a trackball to reset it to its default value. You can also change the trackballs sensitivity by going to `Edit -> Preferences -> PostProcessing`.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-6.png|Color Grading - Trackballs]]
+</p>
 
 ### Properties
 
@@ -122,7 +134,9 @@ Grading curves are an advanced way to adjust specific ranges in hue, saturation 
 
 These curves, also called `Master`, `Red`, `Green` and `Blue` affect the selected input channels intensity across the whole image. The X axis of the graph represents input intensity and the Y axis represents output intensity for the selected channel. This can be used to further adjust the appearance of basic attributes such as contrast and brightness.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-11.png|Color Grading - YRGB]]
+</p>
 
 >  **Note:** these curves are only available with the **Low Definition Range** mode.
 
@@ -130,22 +144,30 @@ These curves, also called `Master`, `Red`, `Green` and `Blue` affect the selecte
 
 Used to shift hues within specific ranges. This curve shifts the input hue (X axis) according to the output hue (Y axis). This can be used to fine tune hues of specific ranges or perform color replacement.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-7.png|Color Grading - Hue vs Hue]]
+</p>
 
 ### Hue vs Sat
 
 Used to adjust saturation of hues within specific ranges. This curve adjusts saturation (Y axis) according to the input hue (X axis). This can be used to tone down particularly bright areas or create artistic effects such as monochromatic except a single dominant color.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-8.png|Color Grading - Hue vs Sat]]
+</p>
 
 ### Sat vs Sat
 
 Used to adjust saturation of areas of certain saturation. This curve adjusts saturation (Y axis) according to the input saturation (X axis). This can be used to fine tune saturation adjustments made with settings from the **Tone** section.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-9.png|Color Grading - Sat vs Sat]]
+</p>
 
 ### Lum vs Sat
 
 Used to adjust saturation of areas of certain luminance. This curve adjusts saturation (Y axis) according to the input luminance (X axis). This can be used to desaturate areas of darkness to provide an interesting visual contrast.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grading-10.png|Color Grading - Lum vs Sat]]
+</p>
