@@ -4,7 +4,9 @@ The **Grain** effect is based on a coherent gradient noise. It is commonly used 
 
 > **TODO:** before/after screenshot
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/grain.png|Grain]]
+</p>
 
 ### Properties
 
