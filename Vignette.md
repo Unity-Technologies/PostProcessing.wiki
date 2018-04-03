@@ -17,7 +17,9 @@ See the [Graphics Hardware Capabilities and Emulation](https://docs.unity3d.com/
 
 Classic mode offers parametric controls for the position, shape and intensity of the Vignette. This is the most common way to use the effect.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/vignette-1.png|Vignette - Classic]]
+</p>
 
 ### Properties
 
@@ -34,7 +36,9 @@ Classic mode offers parametric controls for the position, shape and intensity of
 
 Masked mode multiplies a custom texture mask over the screen to create a Vignette effect. This mode can be used to achieve less common or irregular vignetting effects.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/vignette-2.png|Vignette - Masked]]
+</p>
 
 ### Properties
 
