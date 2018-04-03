@@ -2,7 +2,9 @@ This effect simulates the shape of a lens by distorting or undistorting the fina
 
 > **TODO:** before/after screenshot
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/lensdistortion.png|Lens Distortion]]
+</p>
 
 ### Properties
 
