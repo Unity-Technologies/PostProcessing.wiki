@@ -18,7 +18,9 @@ They are set per-camera on the **Post-process Layer** component.
 
 **FXAA** is the cheapest technique and is recommended for mobile and other platforms that don’t support motion vectors, which are required for **TAA**.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/aa-1.png|Fast Approximate Anti-aliasing]]
+</p>
 
 ### Properties
 
@@ -41,7 +43,9 @@ See the [Graphics Hardware Capabilities and Emulation](https://docs.unity3d.com/
 
 **SMAA** is a higher quality anti-aliasing effect than **FXAA** but it's also slower. Depending on the art-style of your game it can work as well as **TAA** while avoiding some of the shortcomings of this technique.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/aa-2.png|Subpixel Morphological Anti-aliasing]]
+</p>
 
 ### Properties
 
@@ -67,7 +71,9 @@ See the [Graphics Hardware Capabilities and Emulation](https://docs.unity3d.com/
 
 **TAA** is a more advanced anti-aliasing technique where frames are accumulated over time in a history buffer to be used to smooth edges more effectively. It is substantially better at smoothing edges in motion but requires motion vectors and is more expensive than **FXAA**. Due to this it is recommended for desktop and console platforms.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/aa-3.png|Temporal Anti-aliasing]]
+</p>
 
 ### Properties
 
