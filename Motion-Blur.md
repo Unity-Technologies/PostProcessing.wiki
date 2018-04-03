@@ -2,7 +2,9 @@
 
 > **TODO:** before/after screenshot
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/motionblur.png|Motion Blur]]
+</p>
 
 ### Properties
 
