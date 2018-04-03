@@ -6,7 +6,9 @@ Internally, this effect generates a histogram on every frame and filters it to f
 
 > **TODO:** before/after screenshot
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/autoexposure.png|Auto Exposure]]
+</p>
 
 ### Properties
 
