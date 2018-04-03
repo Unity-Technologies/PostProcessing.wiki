@@ -6,7 +6,9 @@ The current implementation of **Screen-space reflections** in Unity is tuned for
 
 > **TODO:** before/after screenshot
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/ssr.png|Screen Space Reflections]]
+</p>
 
 ### Properties
 
