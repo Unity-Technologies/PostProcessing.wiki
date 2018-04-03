@@ -4,7 +4,9 @@ The Fog effect creates a screen-space fog based on the camera’s [depth texture
 
 > **TODO:** before/after screenshot
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/deferredfog.png|Deferred Fog]]
+</p>
 
 ### Properties
 
