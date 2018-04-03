@@ -4,7 +4,9 @@ The **Chromatic Aberration** effect is used to replicate this camera defect, it 
 
 > **TODO:** before/after screenshot
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/chroma.png|Chromatic Aberration]]
+</p>
 
 ### Properties
 
