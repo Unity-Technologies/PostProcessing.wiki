@@ -4,7 +4,9 @@
 
 The first thing you need to enable post-processing on a camera is to add the `Component -> Rendering -> Post-process Layer` component to it.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/quickstart-1.png|Quickstart 1]]
+</p>
 
 The first section describes **Volume blending** settings for this camera:
 
@@ -35,7 +37,9 @@ The way post-processing works in this framework is by using local & global volum
 
 The **Post-process Volume** component can be added to any game object, the camera itself included. But it's generally a good idea to create a dedicated object for each volume. Let's start by creating a global **Post-process Volume**. Create an empty game object and add the component to it (`Component -> Rendering -> Pöst-process Volume`) or use `GameObject -> 3D Object -> Post-process Volume`. Don't forget to add it to a layer that's being used by the mask set in the **Post-process Layer** component you added to your camera.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/quickstart-2.png|Quickstart 2]]
+</p>
 
 By default it's completely empty. Volumes come with two modes:
 
@@ -52,7 +56,9 @@ We also need a to create a profile for this volume (or re-use an existing one). 
 
 We can now start adding effect overrides to the stack.
 
-> **TODO:** editor UI screenshot
+<p align="center">
+[[/images/quickstart-3.png|Quickstart 3]]
+</p>
 
 The anatomy of an effect is as follow:
 
