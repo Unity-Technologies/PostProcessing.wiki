@@ -6,7 +6,15 @@ You can use post-processing effects to simulate physical camera and film propert
 
 The images below demonstrate a scene with and without post-processing.
 
-> **TODO:** before/after screenshot
+<p align="center">
+[[/images/screenshots/home-before.jpg|Before]]
+<br><em>Without post-processing</em>
+</p>
+
+<p align="center">
+[[/images/screenshots/home-after.jpg|After]]
+<br><em>With post-processing</em>
+</p>
 
 ## Contents
 
