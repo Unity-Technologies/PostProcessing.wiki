@@ -17,6 +17,7 @@
 | Intensity        | Strength of the Bloom filter.                                |
 | Threshold        | Filters out pixels under this level of brightness. This value is expressed in gamma-space. |
 | Soft Knee        | Makes transition between under/over-threshold gradual (0 = hard threshold, 1 = soft threshold). |
+| Clamp            | Clamps pixels to control the bloom amount. This value is expressed in gamma-space. |
 | Diffusion        | Changes extent of veiling effects in a screen resolution-independent fashion. |
 | Anamorphic Ratio | Emulates the effect of an anamorphic lens by scaling the bloom vertically (in range [-1,0]) or horizontally (in range [0,1]). |
 | Color            | Tint of the Bloom filter.                                    |
