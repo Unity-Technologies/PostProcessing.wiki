@@ -82,7 +82,7 @@ public class VignettePulse : MonoBehaviour
             .Append(DOTween.To(() => volume.weight, x => volume.weight = x, 0f, 1f))
             .OnComplete(() =>
             {
-                RuntimeUtilities.DestroyVolume(volume, true);
+                RuntimeUtilities.DestroyVolume(volume, true, true);
                 Destroy(this);
             });
     }
