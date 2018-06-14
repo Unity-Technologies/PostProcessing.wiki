@@ -43,9 +43,9 @@ public class VignettePulse : MonoBehaviour
         m_Vignette.intensity.value = Mathf.Sin(Time.realtimeSinceStartup);
     }
 
-    void Destroy()
+    void OnDestroy()
     {
-        RuntimeUtilities.DestroyVolume(m_Volume, true);
+        RuntimeUtilities.DestroyVolume(m_Volume, true, true);
     }
 }
 ```
