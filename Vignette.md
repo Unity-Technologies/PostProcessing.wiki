@@ -25,7 +25,7 @@ Classic mode offers parametric controls for the position, shape and intensity of
 
 | Property   | Function                                                 |
 | -------------- | ------------------------------------------------------------ |
-| Color      | Vignette color. Use the alpha channel for transparency.      |
+| Color      | Vignette color.      |
 | Center     | Sets the vignette center point (screen center is [0.5,0.5]). |
 | Intensity  | Amount of vignetting on screen.                              |
 | Smoothness | Smoothness of the vignette borders.                          |
