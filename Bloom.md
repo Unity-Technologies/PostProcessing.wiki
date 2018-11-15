@@ -2,7 +2,9 @@
 
 **Lens Dirt** applies a fullscreen layer of smudges or dust to diffract the Bloom effect. This is commonly used in modern first person shooters.
 
-> **TODO:** before/after screenshot
+<p align="center">
+[[/images/screenshots/screenshot-bloom.jpg|Bloom]]
+</p>
 
 <p align="center">
 [[/images/bloom.png|Bloom]]
