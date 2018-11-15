@@ -1,6 +1,8 @@
 Color grading is the process of altering or correcting the color and luminance of the final image. You can think of it like applying filters in software like Instagram.
 
-> **TODO:** before/after screenshot
+<p align="center">
+[[/images/screenshots/screenshot-grading.jpg|Color Grading]]
+</p>
 
 The **Color Grading** effect comes with three modes:
 
