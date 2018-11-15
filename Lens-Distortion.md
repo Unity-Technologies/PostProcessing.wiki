@@ -1,6 +1,8 @@
 This effect simulates the shape of a lens by distorting or undistorting the final rendered picture.
 
-> **TODO:** before/after screenshot
+<p align="center">
+[[/images/screenshots/screenshot-distortion.jpg|Lens distortion]]
+</p>
 
 <p align="center">
 [[/images/lensdistortion.png|Lens Distortion]]
