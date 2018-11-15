@@ -2,8 +2,6 @@ Film grain is the random optical texture of photographic film due to the presenc
 
 The **Grain** effect is based on a coherent gradient noise. It is commonly used to emulate the apparent imperfections of film and often exaggerated in horror themed games.
 
-> **TODO:** before/after screenshot
-
 <p align="center">
 [[/images/grain.png|Grain]]
 </p>
