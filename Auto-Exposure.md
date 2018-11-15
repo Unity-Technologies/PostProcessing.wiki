@@ -4,8 +4,6 @@ This effect dynamically adjusts the exposure of the image according to the range
 
 Internally, this effect generates a histogram on every frame and filters it to find the average luminance value. This histogram, and as such the effect, requires [Compute shader](https://docs.unity3d.com/Manual/ComputeShaders.html) support.
 
-> **TODO:** before/after screenshot
-
 <p align="center">
 [[/images/autoexposure.png|Auto Exposure]]
 </p>
